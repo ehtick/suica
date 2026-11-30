@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<meta http-equiv="Content-type" content="text/html;charset=UTF-8">
+	<script src="../test.js"></script>
+</head>
+
+<body>
+	<suica>
+		<group id='PawnTemplate' >
+				<prism count='6' size='22, 3'>
+				<pyramid count='6' y='3' size='22, 6'>
+				<pyramid count='6' y='5' size='10,25'>
+				<pyramid count='6' y='17' size='13,1.5' spinV='180'>
+				<prism count='6' y='17' size='13,2'>
+				<pyramid count='6' y='19' size='13,1.5'>
+				<pyramid count='6' y='22.3' size='12,3' spinV='180'>
+				<prism count='6' y='22.3' size='12,6'>
+				<pyramid count='6' y='28.3' size='12,3'>
+			</group>
+	</suica>
+	
+	<script>
+		function pawn(center, color)
+		{
+			obj = PawnTemplate.clone.style({center: center});
+				
+			for(var part of obj.groupElements)
+				part.color = color;
+					
+			return obj;
+		}
+			
+		function pawnFrame1(obj)
+		{
+			b = obj.clone;
+				
+			for(var part of b.groupElements)
+			{	part.color = 'red';
+				part.wireframe = true;
+			}
+				
+			return b;
+		}
+			
+			
+		function pawnFrame2(center)
+		{
+			b = PawnTemplate.clone.style({center: center});
+				
+			for(var part of b.groupElements)
+			{	part.color = 'blue';
+				part.wireframe = true;
+			}
+				
+			return b;
+		}
+			
+			
+		p = pawn([25,0,0], 'Snow');
+		pawnFrame1(p)
+
+		q = pawn([25,-30,0], 'yellow');
+		pawnFrame2([25,-30,0]);
+	</script>	
+</body>
+</html>

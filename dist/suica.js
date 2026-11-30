@@ -84327,8 +84327,9 @@ void main() {
 			this.threejs = newMesh;
 			this.threejs.suicaObject = this;
 
-			this.suica.scene.remove( oldMesh );
-			this.suica.scene.add( newMesh );
+			var parent = oldMesh.parent;
+			parent.remove( oldMesh );
+			parent.add( newMesh );
 
 		}
 

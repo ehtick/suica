@@ -9,6 +9,7 @@ var cases = [
 'bug-object-position-scale', 
 'bug-scaled-dashed-lines', 
 'bug-tripple-pendulum', 
+'bug-wireframe-group', 
 'camera-anaglyph', 
 'camera-fullscreen', 
 'camera-fullwindow', 
