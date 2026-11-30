@@ -96,7 +96,7 @@ class AnaglyphEffect extends THREEAnaglyphEffect {
 		super( suica.renderer, suica.canvas.width, suica.canvas.height );
 
 		this.suica = suica;
-		this.suica.camera.focus = distance;
+		this.planeDistance  = distance;
 
 	} // AnaglyphEffect.constructor
 
